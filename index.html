@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080b0b">
+  <meta name="description" content="Muhammad Raza — Software Development, Web Experiences and Cybersecurity learning journey.">
+  <title>Muhammad Raza | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="progress" id="readingProgress"></div>
+  <div class="loader" id="loader"><div class="loader-mark">MR<span>.</span></div><div class="loader-line"><i></i></div><small>INITIALIZING PORTFOLIO</small></div>
+  <header class="header">
+    <a class="brand" href="#home" aria-label="Muhammad Raza home"><span class="brand-icon">MR</span><span>MUHAMMAD<span class="accent">.</span>RAZA</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav" id="nav">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#lab">Cyber Lab</a><a href="#journey">Journey</a><a href="#contact">Contact</a>
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle light and dark theme" title="Toggle theme">☼</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> AVAILABLE FOR LEARNING & COLLABORATION</div>
+        <p class="mono muted">HELLO, WORLD. I'M</p>
+        <h1>Muhammad<br><span class="gradient-text">Raza.</span></h1>
+        <h2 class="hero-role"><span id="typedRole">Software Developer</span><span class="cursor">|</span></h2>
+        <p class="hero-intro">Building digital experiences. Exploring cybersecurity. Turning curiosity into practical projects.</p>
+        <div class="hero-actions"><a class="btn primary" href="#projects">Explore my work <span>↗</span></a><a class="btn secondary" href="#contact">Contact me</a></div>
+        <div class="hero-meta"><span><b class="status-dot"></b> LEARNING BY BUILDING</span><span class="mono" id="localClock">--:--:--</span></div>
+      </div>
+      <div class="hero-art" aria-label="Developer workspace featuring the portfolio portrait">
+        <img class="hero-portrait" src="assets/profile-portrait-v34.jpg" alt="Muhammad Raza profile portrait">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="glow"></div>
+        <div class="code-window">
+          <div class="window-top"><span></span><span></span><span></span><label>portfolio.js</label></div>
+          <pre><code><i>const</i> developer = {
+  name: <em>"Muhammad Raza"</em>,
+  focus: [
+    <em>"Web Development"</em>,
+    <em>"Cybersecurity"</em>,
+    <em>"Python"</em>
+  ],
+  mindset: <em>"Keep building."</em>
+};
+
+developer.<b>create</b>();</code></pre>
+          <div class="window-foot"><span>● SYSTEM ONLINE</span><span>UTF-8</span></div>
+        </div>
+        <div class="floating-chip chip-a"> &lt;/&gt; CODE</div><div class="floating-chip chip-b">⌘ CREATE</div>
+      </div>
+      <a class="scroll-cue" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
+    </section>
+
+    <section class="section content-section" id="about">
+      <div class="section-head"><p class="eyebrow">01 / INTRODUCTION</p><h2>About <span class="gradient-text">Me</span></h2></div>
+      <div class="about-grid">
+        <div class="about-card"><div class="big-mark">MR<span>.</span></div><p class="mono muted">THINK. CODE. SECURE. INNOVATE.</p></div>
+        <div class="about-copy"><h3>Curiosity is where every great build begins.</h3><p>I'm Muhammad Raza, an aspiring developer exploring software development and cybersecurity. I enjoy learning how digital products work, building practical web projects, and strengthening my technical foundations one step at a time.</p><p>This portfolio is a growing record of experiments, learning milestones, and projects. The skills listed here represent areas of focus and learning—not claims of professional certification or experience.</p><a class="text-link" href="#journey">Explore my learning journey ↗</a></div>
+      </div>
+    </section>
+
+    <section class="section content-section" id="skills">
+      <div class="section-head"><p class="eyebrow">02 / TOOLKIT</p><h2>Skills & <span class="gradient-text">Technologies</span></h2><p class="section-desc">Areas I'm exploring and tools I'm learning to use.</p></div>
+      <div class="skill-grid">
+        <article class="skill-card"><span class="card-index">01</span><div class="skill-icon">⌨</div><h3>Web Development</h3><p>HTML5 · CSS3 · JavaScript · React · Node.js</p></article>
+        <article class="skill-card"><span class="card-index">02</span><div class="skill-icon">⌁</div><h3>Cybersecurity</h3><p>Security fundamentals · Web security · Network security · Ethical practice</p></article>
+        <article class="skill-card"><span class="card-index">03</span><div class="skill-icon">▤</div><h3>Systems & Networking</h3><p>Linux · Windows · TCP/IP · Virtualization · Networking</p></article>
+        <article class="skill-card"><span class="card-index">04</span><div class="skill-icon">⚙</div><h3>Developer Tools</h3><p>VS Code · Git · GitHub · Docker · VirtualBox · Wireshark</p></article>
+      </div>
+    </section>
+
+    <section class="section content-section" id="services">
+      <div class="section-head"><p class="eyebrow">03 / WHAT I EXPLORE</p><h2>Services & <span class="gradient-text">Interests</span></h2></div>
+      <div class="service-list">
+        <div><span>01</span><h3>Responsive Websites</h3><p>Clean, accessible interfaces for different screen sizes.</p><b>↗</b></div>
+        <div><span>02</span><h3>Front-end Experiences</h3><p>Interactive web interfaces with HTML, CSS and JavaScript.</p><b>↗</b></div>
+        <div><span>03</span><h3>Cybersecurity Learning</h3><p>Legal, defensive labs and security fundamentals in authorized environments.</p><b>↗</b></div>
+      </div>
+      <p class="notice">These are areas of interest and developing capability, not a representation of verified commercial services.</p>
+    </section>
+
+    <section class="section-shell section-block" id="projects">
+      <div class="section-heading reveal"><p class="section-index">04 — SELECTED WORK</p><h2>Build. Test.<br><span>Improve. Repeat.</span></h2><p class="heading-note">Project slots are ready. Add real repositories, demos, and screenshots when they are ready to share.</p></div>
+      <div class="project-toolbar reveal"><span>PROJECT DIRECTORY</span><label class="project-search-wrap"><span>⌕</span><input id="projectSearch" type="search" placeholder="Search projects..." aria-label="Search projects"></label><div class="filter-row" id="projectFilters"><button class="filter active" data-filter="all">All</button><button class="filter" data-filter="web">Web</button><button class="filter" data-filter="python">Python</button><button class="filter" data-filter="cyber">Cyber Labs</button><button class="filter" data-filter="network">Networking</button></div></div>
+      <div class="project-grid" id="projectGrid">
+        <article class="project-card reveal" data-category="web" data-title="Project showcase slot"><div class="project-art art-web"><span>01</span><b>&lt;/&gt;</b><small>WEB / UI</small></div><div class="project-info"><p>WEB DEVELOPMENT</p><h3>Project showcase slot</h3><span>Replace with a real website project and its live demo.</span><a class="text-link placeholder-link" href="#contact">Add project link <span>↗</span></a></div></article>
+        <article class="project-card reveal" data-category="python" data-title="Python build slot"><div class="project-art art-python"><span>02</span><b>Py</b><small>PYTHON / LOGIC</small></div><div class="project-info"><p>PYTHON PROJECTS</p><h3>Python build slot</h3><span>Replace with a real script, application, or automation project.</span><a class="text-link placeholder-link" href="#contact">Add project link <span>↗</span></a></div></article>
+        <article class="project-card reveal" data-category="cyber" data-title="Learning lab slot"><div class="project-art art-cyber"><span>03</span><b>◇</b><small>AUTHORIZED LAB</small></div><div class="project-info"><p>CYBERSECURITY LABS</p><h3>Learning lab slot</h3><span>Document a safe, authorized lab with its learning outcomes.</span><a class="text-link placeholder-link" href="#lab">View lab principles <span>↗</span></a></div></article>
+        <article class="project-card reveal" data-category="network" data-title="Network project slot"><div class="project-art art-network"><span>04</span><b>⌁</b><small>NETWORK / SYSTEMS</small></div><div class="project-info"><p>NETWORKING</p><h3>Network project slot</h3><span>Show a topology, simulation, or networking study project.</span><a class="text-link placeholder-link" href="#contact">Add project link <span>↗</span></a></div></article>
+      </div>
+      <p class="empty-state" id="emptyProjects" hidden>No matching projects. Try another search.</p>
+      <div class="featured-project reveal"><div><p class="section-tag">FEATURED PROJECTS</p><h3>Your strongest work<br>belongs here.</h3><p>Pin one standout project with a clear problem, your approach, the technologies used, and a working demo or repository.</p></div><div class="featured-placeholder"><span>FEATURED / 00</span><b>Coming<br>into focus<span>.</span></b><small>Awaiting a real project</small></div></div>
+    </section>
+
+    <section class="section content-section" id="lab">
+      <div class="section-head"><p class="eyebrow">05 / SAFE PRACTICE</p><h2>Cybersecurity <span class="gradient-text">Lab</span></h2><p class="section-desc">A learning space focused on ethical, authorized and defensive security.</p></div>
+      <div class="lab-panel"><div class="lab-top"><span><i class="status-dot"></i> DEMO TERMINAL</span><span class="mono">SAFE MODE / SIMULATED</span></div><div class="terminal-output" id="terminalOutput"><p><span class="term-green">raza@portfolio</span>:~$ help</p><p>Available demo commands: <b>help</b>, <b>about</b>, <b>skills</b>, <b>projects</b>, <b>clear</b></p></div><form id="terminalForm" class="terminal-input"><label for="terminalCommand"><span class="term-green">raza@portfolio</span>:~$</label><input id="terminalCommand" autocomplete="off" spellcheck="false" placeholder="type a demo command..." aria-label="Demo terminal command"><button aria-label="Run demo command">↵</button></form><p class="terminal-note">This is a simulated portfolio demo. It does not execute operating-system or network commands.</p></div>
+    </section>
+
+    <section class="section content-section" id="journey">
+      <div class="section-head"><p class="eyebrow">06 / PROGRESS</p><h2>Learning <span class="gradient-text">Journey</span></h2></div>
+      <div class="timeline"><div><span>01</span><article><h3>Build the foundations</h3><p>Practice programming fundamentals, HTML, CSS and JavaScript.</p></article></div><div><span>02</span><article><h3>Make practical projects</h3><p>Turn concepts into small, useful applications and document what I learn.</p></article></div><div><span>03</span><article><h3>Explore security responsibly</h3><p>Learn networking and defensive security through authorized labs.</p></article></div></div>
+    </section>
+
+    <section class="section content-section" id="github">
+      <div class="section-head"><p class="eyebrow">07 / OPEN SOURCE</p><h2>GitHub <span class="gradient-text">Activity</span></h2><p class="section-desc">Public repositories can appear here after adding a GitHub username in config.js.</p></div>
+      <div class="github-panel"><div><span class="github-mark">GH</span><div><h3>Explore my repositories</h3><p id="githubStatus">GitHub profile is not configured yet.</p></div></div><a class="btn secondary" id="githubProfile" href="https://github.com/" target="_blank" rel="noopener">Open GitHub ↗</a></div>
+      <div class="repo-grid" id="repoGrid"></div>
+    </section>
+
+    <section class="section content-section" id="contact">
+      <div class="section-head"><p class="eyebrow">08 / GET IN TOUCH</p><h2>Let's <span class="gradient-text">Connect</span></h2><p class="section-desc">Have a question, suggestion or opportunity? Send a private message.</p></div>
+      <div class="contact-grid">
+        <div class="contact-copy"><h3>Good conversations<br>start with a message.</h3><p>Use the private message form. Your submission is sent to the configured form service and is not displayed publicly on this website.</p><div class="contact-detail"><span>EMAIL</span><a id="emailLink" href="#">Set email in config.js</a><button id="copyEmail" class="copy-btn" type="button">Copy</button></div><div class="social-links" id="socialLinks"></div></div>
+        <form class="private-form" id="privateMessageForm">
+          <div class="form-heading"><span class="status-dot"></span><b>PRIVATE MESSAGE</b><small>Only the site owner receives submissions through the configured form inbox.</small></div>
+          <label for="visitorName">Your name</label><input id="visitorName" name="name" maxlength="80" required placeholder="Enter your name">
+          <label for="visitorEmail">Your email <span>(optional)</span></label><input id="visitorEmail" name="email" type="email" maxlength="160" placeholder="you@example.com">
+          <label for="visitorReview">Message / Review</label><textarea id="visitorReview" name="message" rows="5" maxlength="3000" required placeholder="Write your message or review..."></textarea>
+          <input class="honeypot" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button class="btn primary submit-btn" type="submit" id="sendMessage">Send privately <span>↗</span></button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite">Your message will not be shown in a public review feed.</p>
+          <small class="privacy-note">Please don't include passwords, financial details or other sensitive information.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><a class="brand" href="#home"><span class="brand-icon">MR</span><span>MUHAMMAD<span class="accent">.</span>RAZA</span></a><p>Think. Code. Secure. Innovate.</p><span class="mono">© <span id="year"></span> MUHAMMAD RAZA</span><a href="#home" class="back-top" id="backTop">Back to top ↑</a></footer>
+  <button class="command-hint" id="openPalette" aria-label="Open command palette"><kbd>Ctrl</kbd> + <kbd>K</kbd></button>
+  <div class="palette-backdrop" id="paletteBackdrop" hidden><div class="palette" role="dialog" aria-modal="true" aria-label="Command palette"><div class="palette-search">⌕ <input id="paletteSearch" placeholder="Jump to a section or action..." autocomplete="off"></div><div id="paletteItems"></div><p>ESC to close · ENTER to select</p></div></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="config.js"></script><script src="script.js"></script>
+</body>
+</html>
